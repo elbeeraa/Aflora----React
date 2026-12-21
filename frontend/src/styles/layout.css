@@ -12,8 +12,10 @@
 .app{
     position: relative;
     width: 100%;
-    height: 100%;
-
+    /*Hay que usar el dvh que es que pilla toda la altura de la ventana. 
+    Si ponemos 100% entonces el root que esta por encima tiene height auto y 
+    como los demás elementos son absolute se descuadran por completo*/
+    height: 100dvh;
     overflow: hidden;
 }
 

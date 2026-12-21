@@ -2,7 +2,7 @@ function BarraSuperior() {
     return (
         <header className="barra-superior">
             <div className="contenedor-barra-izq">
-                <img class="nav-foto-perfil" src="/assets/imgs/perfil/perfil1.png" alt="foto de perfil"/>
+                <img className="nav-foto-perfil" src="/assets/imgs/perfil/perfil1.png" alt="foto de perfil"/>
 
                 <div className="nav-contenedor-perfil">
                     <p>Elvira</p>

@@ -19,12 +19,12 @@ function Perfil() {
 
             <div className="contenedor-estadisticas-perfil">
                     <div className="estadisticas-perfil">
-                        <img src="/assets/imgs/perfil/plantar.png" alt=""/>
+                        <img src="/assets/imgs/iconos/plantar.png" alt=""/>
                         <p>Plantas cultivadas</p>
                         <p>24</p>
                     </div>
                     <div className="estadisticas-perfil">
-                        <img src="/assets/imgs/perfil/plantar.png" alt=""/>
+                        <img src="/assets/imgs/iconos/plantar.png" alt=""/>
                         <p>Cosechas obtenidas</p>
                         <p>18</p>
                     </div>
