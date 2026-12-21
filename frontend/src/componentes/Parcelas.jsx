@@ -34,7 +34,7 @@ function Parcelas() {
                 </div>
 
                 <div className="parcela">
-                    <img className="planta" src="/assets/imgs/plantas/marchita.png" alt=""/>
+                    <img className="planta" src="/assets/imgs/plantas/hibisco.png" alt=""/>
                     <img className="seleccionar" src="/assets/imgs/jardin/seleccionar.png" alt=""/>
                 </div>
 

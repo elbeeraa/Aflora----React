@@ -9,11 +9,15 @@ import Perfil from "./Perfil"
 import { useState } from "react"
 
 function Jardin() {
+    //Guarda el valor de ventanaAbierta y con cambiarVentanaAbierta se irá cambiando el valor.
+    //En un principio será null porque no habrá ninguna ventana abierta.
     const [ventanaAbierta, cambiarVentanaAbierta] = useState(null);
 
+    //Declaramos las dos variables a null
     let contenidoVentana = null;
     let menuLateral = null;
 
+    //Hacemos validaciones y dependiendo del valor de ventanaAbierta, se mostrará en la pantalla.
     if(ventanaAbierta === null){
         menuLateral = <MenuLateral onAbrirVentana={cambiarVentanaAbierta}></MenuLateral>
     }
@@ -32,6 +36,7 @@ function Jardin() {
         <>
         <BarraSuperior></BarraSuperior>
         <BotonesInferiores></BotonesInferiores>
+        {/*Si el valor es nulo no da error, simplemente no se muestra */}
         {menuLateral}
         <Parcelas></Parcelas>
 
