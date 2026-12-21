@@ -1,12 +1,12 @@
-function Inventario() {
+function Inventario({onVolver}) {
     return (
-        <div className="contenedor-inventario oculto">
+        <div className="contenedor-inventario">
 
             <div className="nombre-inventario">
                 <p>Inventario</p>
             </div>
 
-            <button className="boton-volver boton">Volver</button>
+            <button className="boton-volver boton" onClick={onVolver}>Volver</button>
 
             <div className="productos-inventario">
 

@@ -1,12 +1,12 @@
-function Perfil() {
+function Perfil({onVolver}) {
     return (
-        <div className="contenedor-perfil oculto">
+        <div className="contenedor-perfil">
 
             <div className="nombre-perfil">
                 <p>Perfil</p>
             </div>
 
-            <button className="boton-volver boton">Volver</button>
+            <button className="boton-volver boton" onClick={onVolver}>Volver</button>
 
             <div className="contenedor-informacion-perfil">
                 <img src="/assets/imgs/perfil/perfil1.png" alt=""/>

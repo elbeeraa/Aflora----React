@@ -1,12 +1,12 @@
-function Tienda() {
+function Tienda({ onVolver }) {
     return (
-        <div className="contenedor-tienda oculto">
+        <div className="contenedor-tienda">
 
             <div className="nombre-tienda">
                 <p>Tienda</p>
             </div>
 
-            <button className="boton-volver boton">Volver</button>
+            <button className="boton-volver boton" onClick={onVolver}>Volver</button>
 
             <div className="dinero-tienda">
                 <img src="/assets/imgs/iconos/moneda.png" alt=""/>
