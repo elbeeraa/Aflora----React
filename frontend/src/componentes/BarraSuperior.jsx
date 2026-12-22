@@ -24,7 +24,7 @@ function BarraSuperior() {
                     <p>500</p>
                 </div>
 
-                <button className="boton-logout" type="button"></button>
+                <a className="boton-logout" type="button" href="/"></a>
 
             </div>
         </header>
