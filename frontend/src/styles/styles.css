@@ -34,7 +34,7 @@ img {
 
 .escenario {
     background-image: url("../assets/imgs/jardin/fondodefinitivo.png");
-    background-size: 100% 100%;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
@@ -199,6 +199,16 @@ img {
     background-position: center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
+
+    image-rendering: pixelated;
+}
+
+/*LOGIN-----------------------------------------------------*/
+.pagina-acceso {
+    background-image: url("/assets/imgs/login/fondo_login.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 
     image-rendering: pixelated;
 }

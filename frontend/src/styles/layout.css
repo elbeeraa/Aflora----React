@@ -444,3 +444,22 @@
 
     z-index: 10;
 }
+
+/*LOGIN Y REGISTRO-----------------------------------------------------*/
+
+.pagina-acceso {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-login,
+.contenedor-registro {
+    background-color: antiquewhite;
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+}

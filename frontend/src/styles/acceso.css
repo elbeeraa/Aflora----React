@@ -3,6 +3,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    background-image: url("/assets/imgs/login/fondo_login.png");
 }
 
 .contenedor-login,

@@ -31,7 +31,6 @@ function LogIn() {
                     ¿No tienes cuenta? 
                     <a href="/registro"> Regístrate</a>
                 </p>
-
             </div>
 
         </main>
