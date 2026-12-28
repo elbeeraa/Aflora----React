@@ -19,17 +19,17 @@ function Jardin() {
 
     //Hacemos validaciones y dependiendo del valor de ventanaAbierta, se mostrará en la pantalla.
     if(ventanaAbierta === null){
-        menuLateral = <MenuLateral onAbrirVentana={cambiarVentanaAbierta}></MenuLateral>
+        menuLateral = <MenuLateral setVentanaAbierta={cambiarVentanaAbierta}></MenuLateral>
     }
 
     if (ventanaAbierta === 'tienda') {
-        contenidoVentana = <Tienda onVolver={() => cambiarVentanaAbierta(null)}></Tienda>;
+        contenidoVentana = <Tienda volver={() => cambiarVentanaAbierta(null)}></Tienda>;
     }
     else if (ventanaAbierta === 'inventario') {
-        contenidoVentana = <Inventario onVolver={() => cambiarVentanaAbierta(null)}></Inventario>;
+        contenidoVentana = <Inventario volver={() => cambiarVentanaAbierta(null)}></Inventario>;
     }
     else if (ventanaAbierta === 'perfil') {
-        contenidoVentana = <Perfil onVolver={() => cambiarVentanaAbierta(null)}></Perfil>;
+        contenidoVentana = <Perfil volver={() => cambiarVentanaAbierta(null)}></Perfil>;
     }
 
     return (
