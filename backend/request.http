@@ -6,7 +6,7 @@ GET http://localhost:3000/usuarios
 
 ###
 
-GET http://localhost:3000/usuarios/1
+GET http://localhost:3000/usuarios/3
 
 ###
 
@@ -29,4 +29,7 @@ Content-Type: application/json
 ###
 
 DELETE http://localhost:3000/usuarios/2
+
+###
+GET http://localhost:3000/api/usuarios
 
