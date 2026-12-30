@@ -1,25 +1,24 @@
 
-
-/*No va*/
-.boton:active {
-    filter: brightness(0.55);
-}
-
-.boton:hover {
-    filter: brightness(0.75);
-}
-
 .boton-volver {
-    border: none;
-    background: transparent;
+    background-color: #e5b77c;
+    color: #241406;
 
-    background-image: url("../assets/imgs/botones/botonesLateralCambiado.png");
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
+    border: 2px solid #241406;
+    border-radius: 4px;
 
-    image-rendering: pixelated;
+    font-size: clamp(13px, 2dvh, 15px);
+    box-shadow: 0 3px 0 #241406;
+
     cursor: pointer;
+}
+
+.boton-volver:hover {
+    background-color: #f6d6b0;
+}
+
+.boton-volver:active {
+    transform: translateY(3px);
+    box-shadow: none;
 }
 
 .oculto {
@@ -184,12 +183,14 @@ img {
 
 /*PRUEBAS*/
 .producto {
-    background-image: url("../assets/imgs/inventario/claro-total.png");
-    background-position: center;
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
+    background-color: #ffd3a6;
+    color: #241406;
 
-    image-rendering: pixelated;
+    border: 2px solid #241406;
+    border-radius: 4px;
+
+    font-size: clamp(13px, 2dvh, 15px);
+    box-shadow: 0 3px 0 #241406;
 }
 
 /*PERFIL-----------------------------------------------------*/
@@ -203,12 +204,5 @@ img {
     image-rendering: pixelated;
 }
 
-/*LOGIN-----------------------------------------------------*/
-.pagina-acceso {
-    background-image: url("/assets/imgs/login/fondo_login.png");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
+/*LOGIN Y REGISTRO-----------------------------------------------------*/
 
-    image-rendering: pixelated;
-}

@@ -437,29 +437,44 @@
     aspect-ratio: 800/880; /*---------------------------------------------------------------*/
 
     display: flex;
-    align-items: end;
+    align-items: center;
     justify-content: center;
+    flex-direction: column;
+    gap: 10px;
 
     padding: 2%;
 
     z-index: 10;
 }
 
+.contenedor-informacion-perfil{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 10px;
+}
+
+.contenedor-estadisticas-perfil{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.estadisticas-perfil{
+ display: flex;
+ align-items: center;
+ justify-content: start;
+ gap: 10px;
+}
+
+.estadisticas-perfil img {
+    width: 10%;
+}
 /*LOGIN Y REGISTRO-----------------------------------------------------*/
 
-.pagina-acceso {
-    width: 100%;
-    min-height: 100vh;
+/* ========================================= */
+/*              PÁGINA LOGIN                 */
+/* ========================================= */
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
 
-.contenedor-login,
-.contenedor-registro {
-    background-color: antiquewhite;
-    width: 90%;
-    max-width: 400px;
-    padding: 30px;
-}
+

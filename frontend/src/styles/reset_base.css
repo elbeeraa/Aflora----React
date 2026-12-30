@@ -18,8 +18,15 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    color: var(--color-texto);
     font-family: 'pixel', sans-serif;
+}
+
+p {
+    color: var(--color-texto);
+}
+
+h2 {
+    color: #ffd3a6;
 }
 
 /*BASE--------------------------------------------*/

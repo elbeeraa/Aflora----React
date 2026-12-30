@@ -1,69 +1,96 @@
-
 function Registro() {
-  return (
-    <main className="pagina-acceso">
+    return (
+        <main className="pagina-acceso">
 
-            <div className="contenedor-registro">
+            <div className="contenedor-total">
+                <div className="imagen-titulo">
+                    <img
+                        src="/assets/imgs/login/titulo.png"
+                        alt="Aflora"
+                    />
+                </div>
 
-                <h1>Crear cuenta</h1>
+                <div className="contenedor-acceso registro">
 
-                <form>
+                    <div className="contenido-acceso">
 
-                    <div className="campo-formulario">
-                        <label htmlFor="username">Nombre de usuario</label>
-                        <input
-                            type="text"
-                            id="username"
-                            placeholder="Introduce tu nombre"
-                            required
-                        />
+                        <h1>Registro</h1>
+
+                        <form>
+
+                            <div className="campo">
+                                <label htmlFor="nombre">
+                                    Nombre
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="nombre"
+                                    name="nombre"
+                                    placeholder="Introduce tu nombre"
+                                    required
+                                />
+                            </div>
+
+                            <div className="campo">
+                                <label htmlFor="email">
+                                    Correo electrónico
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Introduce tu correo"
+                                    required
+                                />
+                            </div>
+
+                            <div className="campo">
+                                <label htmlFor="password">
+                                    Contraseña
+                                </label>
+
+                                <input
+                                    type="password"
+                                    id="password"
+                                    name="password"
+                                    placeholder="Introduce tu contraseña"
+                                    required
+                                />
+                            </div>
+
+                            <div className="campo">
+                                <label htmlFor="confirmar-password">
+                                    Confirmar contraseña
+                                </label>
+
+                                <input
+                                    type="password"
+                                    id="confirmar-password"
+                                    name="confirmarPassword"
+                                    placeholder="Repite tu contraseña"
+                                    required
+                                />
+                            </div>
+
+                            <button type="submit">
+                                Registrarse
+                            </button>
+
+                        </form>
+
+                        <p className="texto-acceso">
+                            ¿Ya tienes cuenta?
+                            <a href="/"> Inicia sesión</a>
+                        </p>
+
                     </div>
 
-                    <div className="campo-formulario">
-                        <label htmlFor="email">Correo electrónico</label>
-                        <input
-                            type="email"
-                            id="email"
-                            placeholder="Introduce tu correo"
-                            required
-                        />
-                    </div>
-
-                    <div className="campo-formulario">
-                        <label htmlFor="password">Contraseña</label>
-                        <input
-                            type="password"
-                            id="password"
-                            placeholder="Introduce tu contraseña"
-                            required
-                        />
-                    </div>
-
-                    <div className="campo-formulario">
-                        <label htmlFor="confirmPassword">Confirmar contraseña</label>
-                        <input
-                            type="password"
-                            id="confirmPassword"
-                            placeholder="Repite tu contraseña"
-                            required
-                        />
-                    </div>
-
-                    <button type="submit">
-                        Registrarse
-                    </button>
-
-                </form>
-
-                <p>
-                    ¿Ya tienes cuenta?
-                    <a href="/"> Inicia sesión</a>
-                </p>
-
+                </div>
             </div>
-
         </main>
-  )
+    );
 }
 
-export default Registro
+export default Registro;
