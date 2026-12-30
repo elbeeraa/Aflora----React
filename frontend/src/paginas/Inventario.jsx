@@ -32,31 +32,31 @@ function Inventario({volver}) {
                     <p>x5</p>
                 </div>
 
-                 <div className="producto">
+                <div className="producto">
                     <p>Lavanda</p>
                     <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
                     <p>x5</p>
                 </div>
 
-                 <div className="producto">
+                <div className="producto">
                     <p>Lavanda</p>
                     <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
                     <p>x5</p>
                 </div>
 
-                 <div className="producto">
+                <div className="producto">
                     <p>Lavanda</p>
                     <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
                     <p>x5</p>
                 </div>
 
-                 <div className="producto">
+                <div className="producto">
                     <p>Lavanda</p>
                     <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
                     <p>x5</p>
                 </div>
 
-                 <div className="producto">
+                <div className="producto">
                     <p>Lavanda</p>
                     <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
                     <p>x5</p>

@@ -30,6 +30,7 @@ function LogIn() {
                                     id="email"
                                     name="email"
                                     placeholder="Introduce tu correo"
+                                    value="prueba@gmail.com"
                                     required
                                 />
                             </div>

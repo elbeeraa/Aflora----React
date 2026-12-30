@@ -1,31 +1,3 @@
-
-.boton-volver {
-    background-color: #e5b77c;
-    color: #241406;
-
-    border: 2px solid #3f2106;
-    border-radius: 4px;
-
-    font-size: clamp(13px, 2dvh, 15px);
-    box-shadow: 0 3px 0 #3f2106;
-
-    cursor: pointer;
-}
-
-.boton-volver:hover {
-    background-color: #f6d6b0;
-}
-
-.boton-volver:active {
-    transform: translateY(3px);
-    box-shadow: none;
-}
-
-.oculto {
-    display: none;
-}
-
-
 /*ESCENARIO JARDIN----------------------------*/
 
 .escenario {
@@ -119,12 +91,12 @@
     image-rendering: pixelated;
 }
 
-.botones-laterales button:hover,.botones-inferiores button:hover {
-    filter: brightness(0.85);
+.botones-laterales button:hover,.botones-inferiores button:hover, .producto:hover {
+    filter: brightness(0.8);
 }
 
-.botones-laterales button:active, .botones-inferiores button:active{
-    filter: brightness(0.5);
+.botones-laterales button:active, .botones-inferiores button:active, .producto:active{
+    filter: brightness(0.6);
 }
 
 /*BOTONES INFERIORES------------------------------------------*/
@@ -142,7 +114,50 @@
     image-rendering: pixelated;
 }
 
-/*PANTALLA TIENDA----------------------------------------------*/
+/*PERFIL, INVENTARIO, TIENDA Y AJUSTES*/
+/*CONJUNTO*/
+.contenedor {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    image-rendering: pixelated;
+}
+
+.nombre{
+    border-bottom: 0.75vh solid #3d2d1f;
+    font-weight: bold;
+}
+
+.boton-volver {
+    background-color: #e5b77c;
+    color: #241406;
+
+    border: 2px solid #3f2106;
+    border-radius: 4px;
+
+    font-size: clamp(13px, 2dvh, 15px);
+    box-shadow: 0 3px 0 #3f2106;
+
+    cursor: pointer;
+}
+
+.boton-volver:hover {
+    background-color: #f6d6b0;
+}
+
+.boton-volver:active {
+    transform: translateY(3px);
+    box-shadow: none;
+}
+
+/*TIENDA E INVENTARIO*/
+.tienda{
+    background-image: url("../assets/imgs/tienda/tienda-fondo.png");
+}
+
+.inventario { 
+    background-image: url("../assets/imgs/inventario/inventarioFondo.png");
+}
 
 .dinero-tienda {
     background-image: url("../assets/imgs/botones/botonesLateralCambiado.png");
@@ -153,8 +168,6 @@
     image-rendering: pixelated;
 }
 
-
-/*PRUEBAS*/
 .producto {
     background-color: #ffd3a6;
 
@@ -165,29 +178,10 @@
     box-shadow: 0 3px 0 #3f2106;
 }
 
-/*PERFIL-----------------------------------------------------*/
-
-.contenedor {
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    image-rendering: pixelated;
-}
-
-.ajustes{
-    background-image: url("../assets/imgs/ajustes/ajustesFondo.png");
-}
-
-.inventario { 
-    background-image: url("../assets/imgs/inventario/inventarioFondo.png");
-}
+/*PERFIL*/
 
 .perfil {
     background-image: url("../assets/imgs/perfil/perfilFondo.png");
-}
-
-.tienda{
-    background-image: url("../assets/imgs/tienda/tienda-fondo.png");
 }
 
 .contenedor-informacion-perfil, .contenedor-estadisticas-perfil {
@@ -201,11 +195,10 @@
     box-shadow: 0 3px 0 #3f2106;
 }
 
-.nombre{
-    border-bottom: 0.75vh solid #3d2d1f;
-    font-weight: bold;
+/*AJUSTES*/
+.ajustes{
+    background-image: url("../assets/imgs/ajustes/ajustesFondo.png");
 }
-
 
 
 

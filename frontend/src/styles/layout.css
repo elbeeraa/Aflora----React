@@ -1,10 +1,3 @@
-/*BOTON VOLVER---------------------------------------*/
-.boton-volver{
-    width: clamp(100px, 5vw, 200px);
-    height: 5vh;
-    font-size: clamp(12px, 1vw, 20px);
-}
-
 /*CONTENEDOR APP-----------------------------------*/
 .app{
     position: relative;
@@ -101,7 +94,6 @@
  
     z-index: 10;
 }
-
 
 .contenedor-barra-izq{
     display: flex;
@@ -274,7 +266,81 @@
     font-weight: bold;
 }
 
-/*PANTALLA DE LA TIENDA----------------------------*/
+
+/*PERFIL , INVENTARIO, TIENDA Y AJUSTES-----------------------------------------------------*/
+/*CONJUNTO*/
+.contenedor{
+    position: absolute;
+    left: 6%;
+    top: 55%;
+
+    transform: translateY(-50%);
+
+    width: clamp(300px, 30vw, 580px);
+    aspect-ratio: 800/880; /*---------------------------------------------------------------*/
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+
+    padding: 4%;
+
+    z-index: 10;
+}
+
+.nombre{
+    font-size: clamp(18px, 2vw, 32px);
+}
+
+.boton-volver{
+    width: clamp(100px, 5vw, 200px);
+    height: 5vh;
+    font-size: clamp(12px, 1vw, 20px);
+}
+
+/*PERFIL*/
+
+.contenedor-informacion-perfil{
+   width: 100%;
+   padding: 10px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 10px;
+}
+
+
+.contenedor-informacion-perfil img{
+    width: 30%;
+}
+
+.contenedor-estadisticas-perfil{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2%;
+    width: 100%;
+    padding: 10px;
+}
+
+.estadisticas-perfil{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+}
+
+.estadisticas-perfil img {
+    width: 10%;
+}
+
+/*TIENDA*/
+
+.tienda{
+    /*arriba izq/der abajo*/
+    padding: 6% 3% 3%;
+}
 .contenedor-dinero-tienda{
     width: 100%;
     display: flex;
@@ -297,7 +363,12 @@
     aspect-ratio: 1/1;
 }
 
-/*CONTENEDOR DE PRODUCTOS TIENDA*/
+/*INVENTARIO*/
+.inventario{
+    padding: 3%;
+}
+
+/*CONTENEDOR DE PRODUCTOS TIENDA E INVENTARIO*/
 
 .contenedor-productos{
     display: flex;
@@ -330,86 +401,14 @@
 }
 
 .producto > img{
-    width: clamp(25px,3.5vw,100px);
+    width: clamp(25px,3.5vw,50px);
 }
 
 .dinero-producto img{
-    width: clamp(15px,1vw,50px);
+    width: clamp(10px,1vw,20px);
 }
 
 .dinero-producto{
     display: flex;
     align-items: center;
-}
-
-/*VENTANA DEL INVENTARIO-----------------------------------------------------*/
-
-
-
-/*VENTANA DEL PERFIL-----------------------------------------------------*/
-
-.contenedor{
-    position: absolute;
-    left: 6%;
-    top: 55%;
-
-    transform: translateY(-50%);
-
-    width: clamp(300px, 30vw, 580px);
-    aspect-ratio: 800/880; /*---------------------------------------------------------------*/
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-direction: column;
-
-    padding: 4%;
-
-    z-index: 10;
-}
-
-.inventario{
-    padding: 3%;
-}
-
-.tienda{
-    /*arriba izq/der abajo*/
-    padding: 6% 3% 3%;
-}
-
-.contenedor-informacion-perfil{
-   width: 100%;
-   padding: 10px;
-   display: flex;
-   align-items: center;
-   justify-content: center;
-   gap: 10px;
-}
-
-.nombre{
-    font-size: clamp(18px, 2vw, 32px);
-}
-
-.contenedor-informacion-perfil img{
-    width: 30%;
-}
-
-.contenedor-estadisticas-perfil{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 2%;
-    width: 100%;
-    padding: 10px;
-}
-
-.estadisticas-perfil{
- display: flex;
- align-items: center;
- justify-content: start;
- gap: 10px;
-}
-
-.estadisticas-perfil img {
-    width: 10%;
 }
