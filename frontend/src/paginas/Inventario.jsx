@@ -1,14 +1,12 @@
 function Inventario({volver}) {
     return (
-        <div className="contenedor-inventario">
+        <div className="contenedor inventario">
 
-            <div className="nombre-inventario">
+            <div className="nombre">
                 <p>Inventario</p>
             </div>
 
-            <button className="boton-volver boton" onClick={volver}>Volver</button>
-
-            <div className="productos-inventario">
+            <div className="contenedor-productos">
 
                 <div className="producto">
                     <p>Fresa</p>
@@ -33,7 +31,38 @@ function Inventario({volver}) {
                     <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
                     <p>x5</p>
                 </div>
+
+                 <div className="producto">
+                    <p>Lavanda</p>
+                    <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
+                    <p>x5</p>
+                </div>
+
+                 <div className="producto">
+                    <p>Lavanda</p>
+                    <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
+                    <p>x5</p>
+                </div>
+
+                 <div className="producto">
+                    <p>Lavanda</p>
+                    <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
+                    <p>x5</p>
+                </div>
+
+                 <div className="producto">
+                    <p>Lavanda</p>
+                    <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
+                    <p>x5</p>
+                </div>
+
+                 <div className="producto">
+                    <p>Lavanda</p>
+                    <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
+                    <p>x5</p>
+                </div>
             </div>
+            <button className="boton-volver boton" onClick={volver}>Volver</button>
         </div>
     )
 }

@@ -1,12 +1,10 @@
 function Perfil({volver}) {
     return (
-        <div className="contenedor-perfil">
+        <div className="contenedor perfil">
 
-            <div className="nombre-perfil">
+            <div className="nombre">
                 <p>Perfil</p>
             </div>
-
-            <button className="boton-volver boton" onClick={volver}>Volver</button>
 
             <div className="contenedor-informacion-perfil">
                 <img src="/assets/imgs/perfil/perfil1.png" alt=""/>
@@ -34,6 +32,8 @@ function Perfil({volver}) {
                         <p>700</p>
                     </div>
             </div>
+
+            <button className="boton-volver boton" onClick={volver}>Volver</button>
         </div>
     )
 }

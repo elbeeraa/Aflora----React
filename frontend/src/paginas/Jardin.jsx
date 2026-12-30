@@ -5,6 +5,7 @@ import Parcelas from '../componentes/Parcelas'
 import Tienda from "./Tienda"
 import Inventario from "./Inventario"
 import Perfil from "./Perfil"
+import Ajustes from "./Ajustes"
 
 import { useState } from "react"
 
@@ -30,6 +31,9 @@ function Jardin() {
     }
     else if (ventanaAbierta === 'perfil') {
         contenidoVentana = <Perfil volver={() => cambiarVentanaAbierta(null)}></Perfil>;
+    }
+    else if (ventanaAbierta === 'ajustes') {
+        contenidoVentana = <Ajustes volver={() => cambiarVentanaAbierta(null)}></Ajustes>;
     }
 
     return (

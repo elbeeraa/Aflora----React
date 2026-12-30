@@ -1,16 +1,15 @@
 function Tienda({ volver }) {
     return (
-        <div className="contenedor-tienda">
+        <div className="contenedor tienda">
 
-            <div className="nombre-tienda">
+            <div className="nombre">
                 <p>Tienda</p>
             </div>
-
-            <button className="boton-volver boton" onClick={volver}>Volver</button>
-
-            <div className="dinero-tienda">
-                <img src="/assets/imgs/iconos/moneda.png" alt=""/>
-                <p>500</p>
+            <div className="contenedor-dinero-tienda">
+                <div className="dinero-tienda">
+                    <img src="/assets/imgs/iconos/moneda.png" alt=""/>
+                    <p>500</p>
+                </div>
             </div>
 
             <div className="contenedor-productos">
@@ -54,7 +53,58 @@ function Tienda({ volver }) {
                         <p>120</p>
                     </div>
                 </div>
+
+                <div className="producto">
+                    <p>Lavanda</p>
+                    <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
+
+                    <div className="dinero-producto">
+                        <img src="/assets/imgs/iconos/moneda.png" alt=""/>
+                        <p>120</p>
+                    </div>
+                </div>
+
+                <div className="producto">
+                    <p>Lavanda</p>
+                    <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
+
+                    <div className="dinero-producto">
+                        <img src="/assets/imgs/iconos/moneda.png" alt=""/>
+                        <p>120</p>
+                    </div>
+                </div>
+
+                <div className="producto">
+                    <p>Lavanda</p>
+                    <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
+
+                    <div className="dinero-producto">
+                        <img src="/assets/imgs/iconos/moneda.png" alt=""/>
+                        <p>120</p>
+                    </div>
+                </div>
+
+                <div className="producto">
+                    <p>Lavanda</p>
+                    <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
+
+                    <div className="dinero-producto">
+                        <img src="/assets/imgs/iconos/moneda.png" alt=""/>
+                        <p>120</p>
+                    </div>
+                </div>
+
+                <div className="producto">
+                    <p>Lavanda</p>
+                    <img src="/assets/imgs/semillas/semillasLavanda.png" alt="semillas de lavanda"/>
+
+                    <div className="dinero-producto">
+                        <img src="/assets/imgs/iconos/moneda.png" alt=""/>
+                        <p>120</p>
+                    </div>
+                </div>
             </div>
+            <button className="boton-volver boton" onClick={volver}>Volver</button>
         </div>
     )
 }

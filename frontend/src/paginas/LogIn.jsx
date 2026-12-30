@@ -18,7 +18,7 @@ function LogIn() {
 
                         <h1>Iniciar sesión</h1>
 
-                        <form>
+                        <form action={'/jardin'}>
 
                             <div className="campo">
                                 <label htmlFor="email">
