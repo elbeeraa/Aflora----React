@@ -1,3 +1,4 @@
+import BotonesInferiores from "../componentes/BotonesInferiores"
 function Parcelas() {
     return (
         <main className="escenario">
@@ -76,6 +77,8 @@ function Parcelas() {
                 </div>
 
             </div>
+            {/*Pongo aqui los botones inferiores para que al redimensionarse la pantalla, sigan debajo de las parcelas*/}
+            <BotonesInferiores></BotonesInferiores>
         </main>
     )
 }

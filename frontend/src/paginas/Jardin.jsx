@@ -39,7 +39,7 @@ function Jardin() {
     return (
         <>
         <BarraSuperior></BarraSuperior>
-        <BotonesInferiores></BotonesInferiores>
+        {/*<BotonesInferiores></BotonesInferiores>*/}
         {/*Si el valor es nulo no da error, simplemente no se muestra */}
         {menuLateral}
         <Parcelas></Parcelas>
